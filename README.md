@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Swiggy SplitVerse (Demo Prototype)
 
 > **Important Disclaimer:** This is a **campus group food ordering prototype** using fictional restaurants, seeded menus, and simulated payments/tracking. It is **not** an official Swiggy product, does not scrape or call Swiggy APIs, and never collects real payment details or sensitive personal data.
@@ -62,3 +63,7 @@ npm run dev:client
    - Everyone pays their own share + equal delivery-fee share estimate (~₹10 each instead of ₹40).
 4. Click **Proceed to Split Checkout → Proceed to Simulated Pay**, simulate `Paid` / `Pending` / `Failed` independently, and advance the 7-stage animated delivery tracker!
 5. Click **Reset Demo Data** anytime in Profile or the Demo Persona Switcher to restore the fresh seeded scenario.
+=======
+# Swiggy-Splitverse
+Swiggy Split lets students and nearby people join food groups ordering from the same restaurant. Through a 10-minute matching window, users can discover groups, choose their favourite meals, pay individually, and share delivery costs. Enjoy your cravings, connect with others, and make food ordering more affordable!
+>>>>>>> c3b17c03772d71721a7626a61362467a85ac3b57
